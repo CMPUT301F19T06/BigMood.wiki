@@ -1,6 +1,6 @@
 ### Format  
 Term: Definition
 ***
-- User: A person that uses the app
-- Mood: A feeling you feel during a specific moment in time
-- Friend: A another user that you follow, you gets update to their mood event posts
+- User: An account belonging to a user of the application
+- Mood: An entry in a user's mood history that tracks the location, status, and various other information
+- Friend: A followed account. Once friended the location of the most recent view can be found as well as mood data.
