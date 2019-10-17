@@ -36,21 +36,21 @@ MOODS
     
     
 OTHER MOOD DETAILS
-US 02.01.01
-Requirements
-I want to have a brief explanation of a mood event so that anyone can understand the summary of a mood event by going over the description.
-Max 20 characters or 3 words
+- US 02.01.01
+  - Requirements
+    - I want to have a brief explanation of a mood event so that anyone can understand the summary of a mood event by going over the description.
+    - Max 20 characters or 3 words
 
-Low Risk
-SP - 10
+  - Low Risk
+  - SP - 10
 
 
 
-US 02.02.01
-Requirements
-I want to add photos to a mood event so that I can have a visual representation of my event.
+- US 02.02.01
+  - Requirements
+    -I want to add photos to a mood event so that I can have a visual representation of my event.
 
-High Risk
+* * * High Risk
 SP - 50
 
 US 02.03.01
