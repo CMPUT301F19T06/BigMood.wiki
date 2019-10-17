@@ -1,10 +1,10 @@
 MOODS
 - US 01.01.01
-  - Requirements
-      - I want to add a mood event [Date, Time, Emotional state (Required), reason(optional) and social situation (optional)] to give detail and context for each mood
+ - Requirements
+  - I want to add a mood event [Date, Time, Emotional state (Required), reason(optional) and social situation (optional)] to give detail and context for each mood
 
-Low Risk
-SP - 0
+ - Low Risk
+ - SP - 0
 
 US 01.02.01
 Requirements
