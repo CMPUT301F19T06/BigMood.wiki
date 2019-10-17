@@ -1,3 +1,4 @@
 ### Format  
-![UML Diagram](https://drive.google.com/open?id=1we6EFJOlpoCNd6WUI7Too8utQO2heqY1)
+![UI Flow Diagram](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/UIFlowDiagram.png)
+![UML Diagram](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/UML_NoActivities.png)
 ***
