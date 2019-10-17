@@ -1,38 +1,38 @@
 MOODS
 - US 01.01.01
- - Requirements
-  - I want to add a mood event [Date, Time, Emotional state (Required), reason(optional) and social situation (optional)] to give detail and context for each mood
+  - Requirements
+    - I want to add a mood event [Date, Time, Emotional state (Required), reason(optional) and social situation (optional)] to give detail and context for each mood
 
- - Low Risk
- - SP - 0
+  - Low Risk
+  - SP - 0
 
-US 01.02.01
-Requirements
-I want to have consistent usage of emoticons and colour to represent emotional state as it is easy and understandable to express to users
+- US 01.02.01
+  - Requirements
+    - I want to have consistent usage of emoticons and colour to represent emotional state as it is easy and understandable to express to users
 
-Low Risk
-SP - 10
+  - Low Risk
+  - SP - 10
 
-US 01.03.01
-Requirements
-I want a detailed view of a specific mood event so that anyone can understand the reason for me being in that mood by reading the description.
+- US 01.03.01
+  - Requirements
+    - I want a detailed view of a specific mood event so that anyone can understand the reason for me being in that mood by reading the description.
 
-Low Risk
-SP - 5
+  - Low Risk
+  - SP - 5
 
-US 01.04.01
-Requirements
-I want to edit a specific mood event so that it is easy to change any mood specific details of an event.
+- US 01.04.01
+  - Requirements
+    - I want to edit a specific mood event so that it is easy to change any mood specific details of an event.
 
-Low Risk
-SP - 10
+  - Low Risk
+  - SP - 10
 
-US 01.05.01
-Requirements
-I want to delete a specific mood event which I feel unnecessary.
+- US 01.05.01
+  - Requirements
+    - I want to delete a specific mood event which I feel unnecessary.
 
-Low Risk
-SP - 0
+  - Low Risk
+  - SP - 0
     
     
 OTHER MOOD DETAILS
