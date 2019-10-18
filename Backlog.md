@@ -1,4 +1,4 @@
-MOODS
+**MOODS**
 - US 01.01.01
   - Requirements
     - I want to add a mood event [Date, Time, Emotional state (Required), reason(optional) and social situation (optional)] to give detail and context for each mood
@@ -34,7 +34,7 @@ MOODS
   - Low Risk
   - SP - 0
     
-OTHER MOOD DETAILS
+**OTHER MOOD DETAILS**
 - US 02.01.01
   - Requirements
     - I want to have a brief explanation of a mood event so that anyone can understand the summary of a mood event by going over the description.
@@ -62,7 +62,7 @@ OTHER MOOD DETAILS
   - SP - 10
     
     
-PROFILE
+**PROFILE**
 - US 03.01.01
   - Requirements
     - I want to have a user specific profile page so that anyone can visit my profile and view my latest mood events.
@@ -71,7 +71,7 @@ PROFILE
   - Low Risk
   - SP - 20
 
-MOOD HISTORY
+**MOOD HISTORY**
 - US 04.01.01
   - Requirements
     - List of mood history so I can easily find past moods
@@ -89,7 +89,7 @@ MOOD HISTORY
   - SP - 50
     
 
-MOOD FOLLOWING & SHARING
+**MOOD FOLLOWING & SHARING**
 - US 05.01.01
   - Requirements
     - I want to send a follow request to another user so that I can make a social interaction with friends and people I know and know about their moods.
@@ -113,7 +113,7 @@ MOOD FOLLOWING & SHARING
   - High Risk
   - SP - 80
 
-GEOLOCATION & MAPS
+**GEOLOCATION & MAPS**
 - US 06.01.01
   - Requirements
     - I want to have the option to pin current location to a mood event so that anyone can view where my most recent mood event occurred
@@ -139,7 +139,7 @@ Only show on map if it has a location
   - SP - 100
     
 
-NOTES:
+**NOTES:**
 - Custom logo in the login screen
 - MoodView picture has a default background
 - Setting button in MoodView top right? or under picture to the left?
@@ -152,7 +152,7 @@ NOTES:
 - User Profile
 - Needs a drop down filter mood button
 
-Naming Convention:
+**Naming Convention:**
 - Class    ActivityName
 - XML        content_name/activity_name
 - id        visualtype_parentname_uniquename
