@@ -26,8 +26,8 @@
 ![GPS](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/GPS.png)
 
 ***
-# FriendView:
-![FriendView](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/FriendView.png)
+# FriendsView:
+![FriendsView](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/FriendsView.png)
 
 ***
 # EditData:
