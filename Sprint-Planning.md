@@ -1,51 +1,55 @@
 MOODS
   - US 01.01.01
-    - Do for week of Nov 27
+    - Do for week of Oct 27
     - Joshua Derkson
 
   - US 01.02.01
 
   - US 01.03.01
+    - Do for week of Oct 27
+    - Nasif Hossain
 
   - US 01.04.01
-    - Do for week of Nov 27
+    - Do for week of Oct 27
     - Joshua Derkson
 
   - US 01.05.01
-    - Do for week of Nov 27
+    - Do for week of Oct 27
     - Joshua Derkson    
     
 OTHER MOOD DETAILS
-US 02.01.01
+  - US 02.01.01
+    - Do for week of Oct 27
+    - Nasif Hossain  
+  - US 02.02.01
 
-US 02.02.01
-
-US 02.03.01
+  - US 02.03.01
     
 PROFILE
-US 03.01.01
-
+  - US 03.01.01
+    - Do for week of Nov 3
+    - Jarrett Yu
 MOOD HISTORY
-US 04.01.01
+  - US 04.01.01
 
-US 04.02.01
+  - US 04.02.01
 
 MOOD FOLLOWING & SHARING
-US 05.01.01
+  - US 05.01.01
 
-US 05.02.01
+  - US 05.02.01
 
-US 05.03.01
+  - US 05.03.01
 
 GEOLOCATION & MAPS
   - US 06.01.01
-    - Do for week of Nov 27
-    - Michael Huang
+    - Do for week of Oct 27
+    - Michael Huang & Joshua Derkson
 
   - US 06.02.01
-    - Do for week of Nov 27
-    - Michael Huang
+    - Do for week of Oct 27
+    - Michael Huang & Joshua Derkson
 
   - US 06.03.01
-    - Do for week of Nov 27
-    - Michael Huang
+    - Do for week of Oct 27
+    - Michael Huang & Joshua Derkson
