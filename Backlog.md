@@ -52,7 +52,7 @@
 
 - US 02.03.01
   - Requirements
-    - Make social situation to be one of:
+    - I want to make social situation be one of:
       - Alone
       - with one other person
       - with 2 or more people
