@@ -38,8 +38,14 @@ US 05.02.01
 US 05.03.01
 
 GEOLOCATION & MAPS
-US 06.01.01
+  - US 06.01.01
+    - Do for week of Nov 27
+    - Michael Huang
 
-US 06.02.01
+  - US 06.02.01
+    - Do for week of Nov 27
+    - Michael Huang
 
-US 06.03.01
+  - US 06.03.01
+    - Do for week of Nov 27
+    - Michael Huang
