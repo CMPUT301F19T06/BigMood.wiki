@@ -1,14 +1,19 @@
 MOODS
-US 01.01.01
+  - US 01.01.01
+    - Do for week of Nov 27
+    - Joshua Derkson
 
-US 01.02.01
+  - US 01.02.01
 
-US 01.03.01
+  - US 01.03.01
 
-US 01.04.01
+  - US 01.04.01
+    - Do for week of Nov 27
+    - Joshua Derkson
 
-US 01.05.01
-    
+  - US 01.05.01
+    - Do for week of Nov 27
+    - Joshua Derkson    
     
 OTHER MOOD DETAILS
 US 02.01.01
