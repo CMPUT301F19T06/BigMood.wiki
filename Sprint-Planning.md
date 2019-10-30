@@ -53,3 +53,11 @@ GEOLOCATION & MAPS
   - US 06.03.01
     - Do for week of Oct 27
     - Michael Huang & Joshua Derkson
+
+OTHERS
+  - Navigation Drawer
+    - Do for week of Oct 27
+    - Ericson Yan
+  - Query
+    - Do for week Oct 27
+    - Jarrett Yu
