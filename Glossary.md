@@ -17,5 +17,4 @@ Term: Definition
   - Surprise: When you feel surprised
   - Sadness: When you are sad
   - Disgust: When you feel disgusted 
-  - Anticipation: When you are anticipating a certain thing
-  - Trust: The feeling when you trust something
+  - Bored: When you feel like doing nothing
