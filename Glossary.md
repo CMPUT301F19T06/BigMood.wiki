@@ -5,7 +5,7 @@ Term: Definition
 - Mood: An entry in a user's mood history that tracks a location, status, and various other information related to their mood.
 - Friend: A followed account. Once friended both users are able to view each others mood data.
 - Dashboard: The main app screen. Contains the recent mood from the user and their followed users
-- EditMood: A page where the details of a mood can be editted. Also used when adding a new mood
+- EditMood: A page where the details of a mood can be edited. Also used when adding a new mood
 - MoodView: The page where the details of a mood can be seen
 - FriendsView: The page where a user can see/control their followed/friends list
 - Login: The page where users can login to their accounts or sign up
