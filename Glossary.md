@@ -11,10 +11,11 @@ Term: Definition
 - Login: The page where users can login to their accounts or sign up
 - MemberView: The page where a user can see another user and if allowed, see their moods
 - Emotional State: The feeling that the user feels at a specific time
-  - Joy: When you are happy
+  - Happy: When you are happy (not joy cause it sounds like an art student)
   - Anger: When you are angry
   - Fear: When you feel scared
   - Surprise: When you feel surprised
-  - Sadness: When you are sad
+  - Sad: When you are sad or down
   - Disgust: When you feel disgusted 
   - Bored: When you feel like doing nothing
+  - Love: When you are in love
