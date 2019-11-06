@@ -62,7 +62,7 @@ OTHERS
     - Do for week Oct 27
     - Jarrett Yu
 
-TODO before Friday 9
+TODO before Friday 9 (Week of Nov4)
 * Ericson: Nav bar fix and login to dashboard
 * Micheal: Designing mood fragment
 * Henry: Mood Recycler view
