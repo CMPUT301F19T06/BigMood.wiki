@@ -61,3 +61,11 @@ OTHERS
   - Query
     - Do for week Oct 27
     - Jarrett Yu
+
+TODO before Friday 9
+* Ericson: Nav bar fix and login to dashboard
+* Micheal: Designing mood fragment
+* Henry: Mood Recycler view
+* Jarret: Redo UI (add color) and continual database integration
+* Nasif: Add and Edit mood
+* Joshua: UML Diagram, update backlog, and follow up with other requirement
