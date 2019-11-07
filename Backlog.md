@@ -137,7 +137,15 @@ Only show on map if it has a location
 
   - High Risk
   - SP - 100
-    
+
+### User Stories Done for Halfway
+* 01.01.01
+* 01.02.01
+* 01.03.01
+* 01.04.01
+* 02.02.01
+* 03.01.01
+* 04.01.01
 
 **NOTES:**
 - Custom logo in the login screen
