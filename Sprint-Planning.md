@@ -62,10 +62,15 @@ OTHERS
     - Do for week Oct 27
     - Jarrett Yu
 
-TODO before Friday 9 (Week of Nov4)
+TODO before Friday 9 (Week of Nov4):
 * Ericson: Nav bar fix and login to dashboard
 * Micheal: Designing mood fragment
 * Henry: Mood Recycler view
 * Jarret: Redo UI (add color) and continual database integration
 * Nasif: Add and Edit mood
 * Joshua: UML Diagram, update backlog, and follow up with other requirement
+
+Week of Nov 11:
+* Henry: Friends view and friend fragment
+* Joshua: GpsActivity xml and class logic flow
+* Micheal: GpsActivity's arcgis implementation
