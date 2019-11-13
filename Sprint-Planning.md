@@ -74,3 +74,4 @@ Week of Nov 11:
 * Henry: Friends view and friend fragment
 * Joshua: GpsActivity xml and class logic flow
 * Micheal: GpsActivity's arcgis implementation
+* Jarrett: User view and profile view
