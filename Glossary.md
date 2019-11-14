@@ -12,10 +12,10 @@ Term: Definition
 - MemberView: The page where a user can see another user and if allowed, see their moods
 - Emotional State: The feeling that the user feels at a specific time
   - Happy: When you are happy (not joy cause it sounds like an art student)
-  - Anger: When you are angry
-  - Fear: When you feel scared
-  - Surprise: When you feel surprised
+  - Angry: When you are angry
+  - Scared: When you feel scared
+  - Surprised: When you feel surprised
   - Sad: When you are sad or down
-  - Disgust: When you feel disgusted 
+  - Disgusted: When you feel disgusted 
   - Bored: When you feel like doing nothing
-  - Love: When you are in love
+  - Touched: When you are in love
