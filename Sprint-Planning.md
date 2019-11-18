@@ -98,7 +98,7 @@ US 06.03.01
 Week (Nov17):
 * Nasif: Finalize edit and addmood, make the ui clean, and return intent  
 * Micheal: Filling out the map functionality, clicking on mood point, etc
-* Ericson: Create test for search function
-* Henry: Friends integration with firebase
+* Ericson: Create test for search function and fix if it fails, and sidebar finalization
+* Henry: Friendsview and firebase
 * Joshua: Integrate mapview with firebase
 * Jarrett: Assist in firebase integration
