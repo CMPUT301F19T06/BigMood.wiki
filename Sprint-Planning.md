@@ -75,3 +75,30 @@ Week of Nov 11:
 * Joshua: GpsActivity xml and class logic flow
 * Micheal: GpsActivity's arcgis implementation
 * Jarrett: User view and profile view
+* Ericson: Search bar for the users
+* Nasif: Filling out the requirements for Mood in Moodview and Moodedit
+
+
+User Stories To Do This Week (nov17)
+Other Mood Details (Polish)
+US 02.01.01
+US 02.03.01
+
+Profile (Minor Question)
+US 03.01.01
+
+Mood Following and Sharing (Firebase Integration)
+US 05.01.01
+US 05.02.01
+
+Geolocation and Maps (Firebase Integration)
+US 06.02.01
+US 06.03.01
+
+Week (Nov17):
+* Nasif: Finalize edit and addmood and make the ui clean
+* Micheal: Filling out the map functionality, clicking on mood point, etc
+* Ericson: Create test for search function
+* Henry: Friends integration with firebase
+* Joshua: Integrate mapview with firebase
+* Jarrett: Assist in firebase integration
