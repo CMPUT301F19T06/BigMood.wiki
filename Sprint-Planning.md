@@ -96,7 +96,7 @@ US 06.02.01
 US 06.03.01
 
 Week (Nov17):
-* Nasif: Finalize edit and addmood and make the ui clean
+* Nasif: Finalize edit and addmood, make the ui clean, and return intent  
 * Micheal: Filling out the map functionality, clicking on mood point, etc
 * Ericson: Create test for search function
 * Henry: Friends integration with firebase
