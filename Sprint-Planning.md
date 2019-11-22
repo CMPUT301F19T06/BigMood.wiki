@@ -84,9 +84,6 @@ Other Mood Details (Polish)
 US 02.01.01
 US 02.03.01
 
-Profile (Minor Question)
-US 03.01.01
-
 Mood Following and Sharing (Firebase Integration)
 US 05.01.01
 US 05.02.01
