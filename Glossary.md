@@ -19,3 +19,8 @@ Term: Definition
   - Disgusted: When you feel disgusted 
   - Bored: When you feel like doing nothing
   - Touched: When you are in love
+- Social Situations: Who was with the user when the mood was made
+  - in a crowd: When the user was with a crowd of people
+  - alone: When the user was alone
+  - with someone: When the user was with one other person
+  - with a few others: When the user was with 2-a few people
