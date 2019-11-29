@@ -66,4 +66,8 @@ A description of each screen is included in the glossary.
 - The side menu has a list of buttons to navigate to all of the major UI Screens including dashboard, map, friends list, edit profile, and logging out.
 ![DashboardSideMenu](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/DashboardSidemenu.png)
 
+# Search menu:
+- Expands when the search icon is pressed. Used to search for other users by display name.
+![Search](https://github.com/CMPUT301F19T06/BigMood/blob/develop/doc/Search.png)
+
 ***
